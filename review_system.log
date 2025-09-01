@@ -1,0 +1,73 @@
+2025-09-01 14:25:37,105 - __main__ - INFO - Started review session: session_20250901_142537
+2025-09-01 14:25:37,106 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 14:25:37,106 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:25:39,446 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:25:39,473 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_142537_20250901_142539.md
+2025-09-01 14:28:10,888 - comprehensive_review_system - INFO - Started review session: session_20250901_142810
+2025-09-01 14:28:10,907 - comprehensive_review_system - INFO - Discovered 13 documents for review
+2025-09-01 14:28:10,908 - comprehensive_review_system - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:28:12,593 - comprehensive_review_system - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:28:12,600 - comprehensive_review_system - INFO - Summary saved to: review_summaries/review_summary_session_20250901_142810_20250901_142812.md
+2025-09-01 14:28:12,642 - comprehensive_review_system - INFO - Discovered 13 documents for review
+2025-09-01 14:28:12,642 - comprehensive_review_system - INFO - Starting parallel analysis of 13 documents with 2 workers
+2025-09-01 14:28:13,670 - comprehensive_review_system - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:28:13,670 - comprehensive_review_system - INFO - Started review session: session_20250901_142813
+2025-09-01 14:28:13,671 - comprehensive_review_system - INFO - Discovered 13 documents for review
+2025-09-01 14:28:13,671 - comprehensive_review_system - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:28:15,447 - comprehensive_review_system - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:28:15,476 - comprehensive_review_system - INFO - Summary saved to: review_summaries/review_summary_session_20250901_142813_20250901_142815.md
+2025-09-01 14:28:15,518 - comprehensive_review_system - INFO - Started review session: session_20250901_142815
+2025-09-01 14:28:15,519 - comprehensive_review_system - INFO - Discovered 13 documents for review
+2025-09-01 14:28:15,519 - comprehensive_review_system - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:28:18,814 - comprehensive_review_system - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:28:18,851 - comprehensive_review_system - INFO - Summary saved to: review_summaries/review_summary_session_20250901_142815_20250901_142818.md
+2025-09-01 14:28:48,895 - comprehensive_review_system - INFO - Started review session: session_20250901_142848
+2025-09-01 14:28:48,897 - comprehensive_review_system - INFO - Discovered 13 documents for review
+2025-09-01 14:28:48,897 - comprehensive_review_system - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:28:50,841 - comprehensive_review_system - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:28:50,845 - comprehensive_review_system - INFO - Summary saved to: review_summaries/review_summary_session_20250901_142848_20250901_142850.md
+2025-09-01 14:32:14,308 - __main__ - INFO - Started review session: session_20250901_143214
+2025-09-01 14:32:14,309 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 14:32:14,309 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:32:16,687 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:32:16,689 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_143214_20250901_143216.md
+2025-09-01 14:48:25,897 - __main__ - INFO - Started review session: session_20250901_144825
+2025-09-01 14:48:25,899 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 14:48:25,899 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:48:27,953 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:48:27,961 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_144825_20250901_144827.md
+2025-09-01 14:54:10,380 - __main__ - INFO - Started review session: session_20250901_145410
+2025-09-01 14:54:10,383 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 14:54:10,383 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:54:12,757 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:54:12,767 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_145410_20250901_145412.md
+2025-09-01 14:56:12,823 - __main__ - INFO - Started review session: session_20250901_145612
+2025-09-01 14:56:12,830 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 14:56:12,830 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 14:56:14,864 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 14:56:14,870 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_145612_20250901_145614.md
+2025-09-01 15:10:49,864 - __main__ - INFO - Started review session: session_20250901_151049
+2025-09-01 15:10:49,866 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 15:10:49,866 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 15:10:52,300 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 15:10:52,307 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_151049_20250901_151052.md
+2025-09-01 15:11:41,363 - __main__ - INFO - Started review session: session_20250901_151141
+2025-09-01 15:11:41,364 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 15:11:41,364 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 15:11:43,772 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 15:11:43,778 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_151141_20250901_151143.md
+2025-09-01 15:13:58,261 - __main__ - INFO - Started review session: session_20250901_151358
+2025-09-01 15:13:58,264 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 15:13:58,265 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 15:14:01,115 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 15:14:01,123 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_151358_20250901_151401.md
+2025-09-01 15:41:27,583 - __main__ - INFO - Started review session: session_20250901_154127
+2025-09-01 15:41:27,585 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 15:41:27,585 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 15:41:29,731 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 15:41:29,736 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_154127_20250901_154129.md
+2025-09-01 15:46:50,132 - __main__ - INFO - Started review session: session_20250901_154650
+2025-09-01 15:46:50,134 - __main__ - INFO - Discovered 13 documents for review
+2025-09-01 15:46:50,134 - __main__ - INFO - Starting parallel analysis of 13 documents with 4 workers
+2025-09-01 15:46:51,910 - __main__ - INFO - Successfully analyzed 13 out of 13 documents
+2025-09-01 15:46:51,990 - __main__ - INFO - Summary saved to: review_summaries/review_summary_session_20250901_154650_20250901_154651.md
